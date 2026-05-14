@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* ── Lock to light mode ────────────────────────────────────────────────────────
+   This app uses a soft pink gradient — OS dark mode forces black bg and
+   makes all Tailwind color classes invisible. Lock to light rendering.
+────────────────────────────────────────────────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: light;
+  }
+  body {
+    background: #fdf2f8 !important;
+    color: #374151 !important;
+  }
+}
+
+/* ── Base resets ────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: #fdf2f8;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
